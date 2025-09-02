@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kodchasan&display=swap" rel="stylesheet">
+</head>
+<style>
+    body {
+      margin: 0;
+      height: 100vh; /* altura da tela inteira */
+      background: linear-gradient(to right, #FDD4DD 50%, #C5D8BC 50%);
+    }
+    h1{
+        color: #C41A5E;
+        font-family: 'Mochiy Pop P One', sans-serif;
+        display: flex;
+        justify-content: center;    
+        align-items: flex-start;     
+        padding-top: 100px;
+        font-size: 100px;
+    }
+    nav {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+}
+
+nav ul {
+  display: flex; 
+  list-style: none;     
+  margin: 0;
+  padding: 0;
+  gap: 30px;              
+}
+
+nav ul li a {
+  text-decoration: none;                     
+  font-family: 'Kodchasan', sans-serif; 
+  font-size: 18px;
+  color: #444;
+  font-weight: bold;
+}
+
+nav ul li a.active {
+  color: #d1006f;  
+  font-weight: bolder;    
+}
+img{
+    width:500px;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+   width: 200px;
+}
+.topo-esquerdo{
+    width:500px;
+    position: absolute;
+    top:5%;
+    left:5%;
+    transform: translate(-5%, -5%);
+   width: 150px;
+}
+
+</style>
+
+<body>
+    <h1>Moranguinho</h1>
+    <nav>
+        <ul>
+          <li><a href="index.html" class="active">Página inicial</a></li>
+          <li><a href="quem.html">Quem sou eu?</a></li>
+          <li><a href="amigas.html">Amigas</a></li>
+          <li><a href="episodios.html">Episódios</a></li>
+        </ul>
+    </nav>
+    <img src="./moranguinho (2).png">
+    <img src="./Moranguinho_Logo.png" alt="Logo" class="topo-esquerdo">
+
+</body>
+</html>
